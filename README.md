@@ -2,6 +2,10 @@
 
 A data visualization project developed in Python as part of a data science portfolio.
 
+## Why I built this project
+
+I built this project to turn a real-world dataset into clear visual evidence, trends, and decision-friendly insights.
+
 ## Overview
 
 This repository demonstrates an end-to-end data science workflow, including exploration, preprocessing, modeling, and evaluation where applicable.
